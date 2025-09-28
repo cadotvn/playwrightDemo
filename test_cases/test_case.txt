@@ -1,0 +1,47 @@
+npm init playwright@latest
+
+npx playwright codegen https://vnexpress.net/lien-he-toa-soan
+
+contactForm.spec.ts
+
+## 🧪 Test Case 1: Verify điền form liên hệ hợp lệ
+
+**Mục tiêu:** Xác minh rằng người dùng có thể nhập đầy đủ thông tin hợp lệ vào form liên hệ.
+
+** Người dùng đã truy cập thành công vào trang [https://vnexpress.net/lien-he-toa-soan](https://vnexpress.net/lien-he-toa-soan).
+
+**Steps**:
+
+1. Mở trình duyệt và truy cập trang liên hệ.
+2. Nhập "Nguyen Van A" vào ô **Họ và tên**.
+3. Nhập mailto:nguyenvana@example.com vào ô **Email**.
+4. Nhập "0123456789" vào ô **Điện thoại**.
+5. Nhập "Playwright demo test" vào ô **Tiêu đề**.
+6. Nhập "Đây là phần nội dung thử nghiệm" vào ô **Nội dung**.
+7. Chọn một giá trị bất kỳ trong dropdown **Danh mục**.
+8. Không nhấn **Gửi**, chỉ quan sát giá trị trong các field.
+
+**Kết quả mong đợi:**
+
+* Tất cả các trường được hiển thị và cho phép nhập.
+* Các giá trị nhập vào hiển thị chính xác trong từng ô.
+
+---
+
+## 🧪 Test Case 2: Verify validation khi bỏ trống form
+
+**Mục tiêu:** Xác minh rằng khi bấm **Gửi** mà không nhập dữ liệu, hệ thống sẽ hiển thị thông báo lỗi yêu cầu nhập.
+
+* **Tiền điều kiện:** Người dùng đã truy cập thành công vào trang liên hệ.
+
+**Steps**:
+
+1. Mở trình duyệt và truy cập trang liên hệ.
+2. Không nhập dữ liệu vào bất kỳ ô nào trong form.
+3. Bấm nút **Gửi**.
+
+**Kết quả mong đợi:**
+
+* Hệ thống hiển thị thông báo lỗi cho các trường bắt buộc (ví dụ: “Họ và tên không được để trống”, “Email không hợp lệ”, “Nội dung không được để trống”).
+* Các trường lỗi được highlight (ví dụ: viền đỏ hoặc message hiển thị ngay dưới ô input).
+* Form không được submit thành công.

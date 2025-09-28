@@ -1,0 +1,8 @@
+---
+description:
+globs:
+alwaysApply: true
+---
+- Project using Playwright and Type Script
+- test website https://vnexpress.net/lien-he-toa-soan, the form have many input
+- follow Playwright best practice

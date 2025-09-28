@@ -1,0 +1,56 @@
+{
+  "name": "playwrightdemo",
+  "version": "1.0.0",
+  "description": "Playwright test automation project for VNExpress contact form",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:e2e": "playwright test tests/e2e",
+    "test:api": "playwright test tests/api",
+    "test:visual": "playwright test tests/visual",
+    "test:accessibility": "playwright test tests/accessibility",
+    "test:chrome": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:mobile": "playwright test --project='Mobile Chrome'",
+    "test:parallel": "playwright test --workers=4",
+    "test:serial": "playwright test --workers=1",
+    "test:retry": "playwright test --retries=3",
+    "test:reporter": "playwright test --reporter=html",
+    "test:update-snapshots": "playwright test --update-snapshots",
+    "test:codegen": "playwright codegen https://vnexpress.net/lien-he-toa-soan",
+    "test:show-report": "playwright show-report",
+    "test:install": "playwright install",
+    "test:install-deps": "playwright install-deps",
+    "lint": "eslint src tests --ext .ts",
+    "lint:fix": "eslint src tests --ext .ts --fix",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf reports test-results playwright-report",
+    "precommit": "npm run lint && npm run type-check && npm run test"
+  },
+  "keywords": [
+    "playwright",
+    "test-automation",
+    "e2e-testing",
+    "typescript",
+    "vnexpress"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.1",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "eslint-plugin-playwright": "^0.15.0",
+    "typescript": "^5.0.0",
+    "axe-playwright": "^4.8.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
